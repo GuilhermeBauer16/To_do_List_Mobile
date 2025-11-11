@@ -2,6 +2,13 @@
 <resources>
     <style name="Theme.ToDoList" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
         <item name="colorPrimary">@color/purple_500</item>
-        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOutline">@color/purple_200</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.RoundedTextField" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
     </style>
 </resources>

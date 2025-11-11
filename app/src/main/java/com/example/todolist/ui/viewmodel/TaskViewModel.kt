@@ -22,8 +22,8 @@ class TaskViewModel(application: Application) : AndroidViewModel(application) {
 
     }
 
-    fun addTask(title: String) = viewModelScope.launch {
-        repository.insert(Task(0, title = title, false))
+    fun addTask(task: Task) = viewModelScope.launch {
+        repository.insert(Task(0, title = task.title, description = task.description, false))
     }
 
     fun deleteTask(task: Task) {
